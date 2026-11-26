@@ -6,16 +6,16 @@
     <description>eWiz updates</description>
     <language>en</language>
     <item>
-      <title>eWiz 0.20.3</title>
-      <pubDate>Sat, 21 Nov 2026 07:18:23 GMT</pubDate>
-      <sparkle:version>2003</sparkle:version>
-      <sparkle:shortVersionString>0.20.3</sparkle:shortVersionString>
+      <title>eWiz 0.20.4</title>
+      <pubDate>Thu, 26 Nov 2026 17:01:53 GMT</pubDate>
+      <sparkle:version>2004</sparkle:version>
+      <sparkle:shortVersionString>0.20.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-<h4>See what's coming</h4>
-<p>Settings › About has a new <b>What's Coming</b> link to the eWiz roadmap: notarized builds, custom charging animations, widgets, Shortcuts actions, battery health over time and more. Requests decide what gets built next, and the roadmap page has a button to suggest one.</p>
+<h4>Your charge limit holds even when macOS switches its own limit off</h4>
+<p>On Macs where eWiz limits charging through macOS's charge limit, macOS sometimes ignores that limit, usually while it recalibrates the battery, and charges to full. eWiz used to only tell you about it. Now it stops the charge itself: the Mac runs on the battery down to 2% under your limit, then takes power again. The "charging past your limit" notification is gone, since the limit no longer gets crossed.</p>
       ]]></description>
-      <enclosure url="https://github.com/stroke-app/ewiz/releases/download/v0.20.3/eWiz-0.20.3.dmg" length="3665734" type="application/octet-stream" sparkle:edSignature="nzot4+w63Za208KDBVz61iFXcRE2iT0fUCO2kBMBT8gPqOvBykIuHbfVpqQy8PG+qBnz4ghSp8yqzbfXvYDBDQ=="/>
+      <enclosure url="https://github.com/stroke-app/ewiz/releases/download/v0.20.4/eWiz-0.20.4.dmg" length="3665553" type="application/octet-stream" sparkle:edSignature="LwHIKFJdcWqW9O27AWHqbbu2BAbW33LVKWJScPuzhrPxXNV6VvgD1yDwRTlUhd69WVXqqf15BHfKBPRpeu5SBQ=="/>
     </item>
   </channel>
 </rss>
