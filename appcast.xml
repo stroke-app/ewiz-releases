@@ -6,16 +6,16 @@
     <description>eWiz updates</description>
     <language>en</language>
     <item>
-      <title>eWiz 0.20.4</title>
-      <pubDate>Thu, 26 Nov 2026 17:01:53 GMT</pubDate>
-      <sparkle:version>2004</sparkle:version>
-      <sparkle:shortVersionString>0.20.4</sparkle:shortVersionString>
+      <title>eWiz 0.20.5</title>
+      <pubDate>Thu, 10 Dec 2026 02:56:15 GMT</pubDate>
+      <sparkle:version>2005</sparkle:version>
+      <sparkle:shortVersionString>0.20.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-<h4>Your charge limit holds even when macOS switches its own limit off</h4>
-<p>On Macs where eWiz limits charging through macOS's charge limit, macOS sometimes ignores that limit, usually while it recalibrates the battery, and charges to full. eWiz used to only tell you about it. Now it stops the charge itself: the Mac runs on the battery down to 2% under your limit, then takes power again. The "charging past your limit" notification is gone, since the limit no longer gets crossed.</p>
+<h4>The helper no longer gets stuck on "Starting helper…"</h4>
+<p>On a Mac under heavy load, one of the commands the helper runs when it starts could hang, and the helper waited on it forever before it was ready, so the panel never got past "Starting helper…". Those commands now give up after 10 seconds and the helper carries on.</p>
       ]]></description>
-      <enclosure url="https://github.com/stroke-app/ewiz/releases/download/v0.20.4/eWiz-0.20.4.dmg" length="3665553" type="application/octet-stream" sparkle:edSignature="LwHIKFJdcWqW9O27AWHqbbu2BAbW33LVKWJScPuzhrPxXNV6VvgD1yDwRTlUhd69WVXqqf15BHfKBPRpeu5SBQ=="/>
+      <enclosure url="https://github.com/stroke-app/ewiz/releases/download/v0.20.5/eWiz-0.20.5.dmg" length="3666755" type="application/octet-stream" sparkle:edSignature="TA8dc7ynU7Anm+U4yXGm/6gaSiv1ZHpIeCpwVb1l+MtLwqJfVFZzPU1Xr2A+beLHzIhRUG1IEihaF/oMllHMAw=="/>
     </item>
   </channel>
 </rss>
