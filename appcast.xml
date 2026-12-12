@@ -6,16 +6,16 @@
     <description>eWiz updates</description>
     <language>en</language>
     <item>
-      <title>eWiz 0.20.5</title>
-      <pubDate>Thu, 10 Dec 2026 02:56:15 GMT</pubDate>
-      <sparkle:version>2005</sparkle:version>
-      <sparkle:shortVersionString>0.20.5</sparkle:shortVersionString>
+      <title>eWiz 0.20.6</title>
+      <pubDate>Sat, 12 Dec 2026 12:47:57 GMT</pubDate>
+      <sparkle:version>2006</sparkle:version>
+      <sparkle:shortVersionString>0.20.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-<h4>The helper no longer gets stuck on "Starting helper…"</h4>
-<p>On a Mac under heavy load, one of the commands the helper runs when it starts could hang, and the helper waited on it forever before it was ready, so the panel never got past "Starting helper…". Those commands now give up after 10 seconds and the helper carries on.</p>
+<h4>Pause charging while your Mac works hard</h4>
+<p>Settings › Charging has a new switch, <b>Pause charging under heavy load</b>. When the CPU stays busy for half a minute, or macOS reports the Mac is running hot, eWiz stops charging the battery so it adds no heat of its own. Charging starts again once the Mac has been calm for two minutes. You choose how busy counts as busy (60% CPU to start with), and the battery always charges when it is under a level you pick (30% to start with), so a long render can't leave you empty. A ready-by top-up, a charge schedule or a charge to 100% still goes ahead. Needs a Mac where eWiz can switch charging off directly; on others the switch isn't shown.</p>
       ]]></description>
-      <enclosure url="https://github.com/stroke-app/ewiz/releases/download/v0.20.5/eWiz-0.20.5.dmg" length="3666755" type="application/octet-stream" sparkle:edSignature="TA8dc7ynU7Anm+U4yXGm/6gaSiv1ZHpIeCpwVb1l+MtLwqJfVFZzPU1Xr2A+beLHzIhRUG1IEihaF/oMllHMAw=="/>
+      <enclosure url="https://github.com/stroke-app/ewiz/releases/download/v0.20.6/eWiz-0.20.6.dmg" length="3698715" type="application/octet-stream" sparkle:edSignature="BMqg3mQRTz2WBAafOaa9OnhrIlOGN+OEKxxUY31El8FatibX3wjAaqK6EbMhaGR4qSufOpVscviGHyeRtFNjCw=="/>
     </item>
   </channel>
 </rss>
